@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="styles/main.qss">styles/main.qss</file>
+        <file alias="styles/dark.qss">styles/dark.qss</file>
+        <file alias="icons/nav_home.svg">icons/nav_home.svg</file>
+        <file alias="icons/nav_add.svg">icons/nav_add.svg</file>
+        <file alias="icons/nav_bill.svg">icons/nav_bill.svg</file>
+        <file alias="icons/nav_stats.svg">icons/nav_stats.svg</file>
+        <file alias="icons/nav_me.svg">icons/nav_me.svg</file>
+    </qresource>
+</RCC>
